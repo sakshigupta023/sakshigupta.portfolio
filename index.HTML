@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sakshi Gupta — Backend Developer</title>
+  <title>Sakshi Gupta — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
@@ -520,7 +520,28 @@
       .stat-num{font-size:1.35rem}
       footer{flex-direction:column;gap:.4rem;text-align:center}
     }
-  </style>
+  
+/* ===== Clean theme overrides ===== */
+:root{--bg:#f7f8fa;--surface:#eef0f4;--card:#fff;--card-hover:#fff;--border:#e1e4ea;--border-hover:#b9c0cc;
+--text:#141a26;--text-secondary:#4a5365;--text-tertiary:#697286;--accent:#1d4ed8;--accent-rgb:29,78,216;--accent2:#1d4ed8;--accent2-rgb:29,78,216;
+--accent3:#1d4ed8;--accent3-rgb:29,78,216;--gold:#1d4ed8;--gold-rgb:29,78,216;--green:#15803d;--green-rgb:21,128,61;--nav-bg:rgba(247,248,250,.9);
+--shadow-sm:0 1px 3px rgba(20,26,38,.06);--shadow-md:0 4px 16px rgba(20,26,38,.08);--shadow-lg:0 10px 30px rgba(20,26,38,.1);--radius:10px;--radius-sm:8px}
+:root[data-theme="dark"]{--bg:#0f141d;--surface:#141a25;--card:#19202d;--card-hover:#1d2534;--border:#2a3344;--border-hover:#43506a;--text:#eef1f7;--text-secondary:#aab3c5;--text-tertiary:#8791a5;
+--accent:#7ba7ff;--accent-rgb:123,167,255;--accent2:#7ba7ff;--accent2-rgb:123,167,255;--accent3:#7ba7ff;--accent3-rgb:123,167,255;--gold:#7ba7ff;--nav-bg:rgba(15,20,29,.9)}
+canvas{display:none!important}
+.section-title span,h1.hero-name em,.stat-num,.contact-title span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--text)!important}
+.nav-links a:hover,.nav-btn-outline:hover{background:var(--surface)}
+a[class*="primary"],button[class*="primary"],.nav-btn-primary{background:var(--accent)!important;color:var(--bg)!important}
+.cursor{width:8px;height:8px;background:var(--accent);transition:transform .2s}
+.cursor-ring{width:32px;height:32px;border:1.5px solid var(--accent);background:rgba(var(--accent-rgb),.08);opacity:.5;transition:transform .2s,opacity .2s}
+#themeBtn{position:fixed;right:16px;bottom:16px;z-index:900;padding:.6rem 1rem;border-radius:99px;border:1px solid var(--border-hover);background:var(--card);color:var(--text);cursor:pointer}
+.cursor,.cursor-ring{display:none!important}
+.hero-image-wrap{max-width:400px;width:100%}
+.hero-image-card{aspect-ratio:1122/1241;height:auto!important;border-radius:20px;transform:none!important;box-shadow:var(--shadow-lg)}
+.hero-image-card img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:none;transform:none!important}
+.hero-image-card::before,.hero-image-card::after,.hero-shine{display:none!important}
+@media(max-width:900px){.hero-image-wrap{order:-1;max-width:280px;margin:0 auto}}
+</style>
 </head>
 <body>
 
@@ -566,10 +587,8 @@
 
     <div class="hero-grid">
       <div class="hero-content">
-        <div class="hero-tag"><span class="dot"></span> Available for Internships</div>
         <h1 class="hero-name">Sakshi<br><em>Gupta</em></h1>
-        <p class="hero-role">Backend Developer · <code>{ AI Integrations }</code></p>
-        <p class="hero-desc">MCA student building scalable APIs, AI-integrated backends and optimized database systems. I write clean server-side code that actually works in production.</p>
+        <p class="hero-desc">MCA student building scalable APIs, backends and optimized database systems. I write clean server-side code that actually works in production.</p>
         <div class="hero-btns">
           <a href="#contact" class="btn-primary">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
@@ -601,12 +620,9 @@
       </div>
 
       <div class="hero-image-wrap" id="heroImageWrap">
-        <div class="hero-float-decor"></div>
-        <div class="hero-float-decor2"></div>
         <div class="hero-image-card" id="heroImageCard">
           <img src="profile.jpg" alt="Sakshi Gupta">
           <div class="hero-shine" id="heroShine"></div>
-          <div class="hero-status"><span class="sd"></span> Open to Internships</div>
         </div>
       </div>
     </div>
@@ -620,9 +636,9 @@
     <h2 class="section-title reveal">Building things that <span>actually</span> work</h2>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>Hey! I'm Sakshi — an <strong>MCA student</strong> at Banasthali Vidyapith with a deep interest in backend systems and AI integration. I started coding because I wanted to build things that matter, and I haven't stopped since.</p>
+        <p>Hey! I'm Sakshi — an <strong>MCA student</strong> at Banasthali Vidyapith with a deep interest in backend systems. I started coding because I wanted to build things that matter, and I haven't stopped since.</p>
         <p>I've shipped real features at <strong>Mayfly Technologies</strong> as an AI Developer Intern, working on products like Nuri: AI Therapy and RewireBuddy. I'm not just a student who codes assignments — I've built and deployed actual backend systems.</p>
-        <p>My stack lives in <strong>Java, Python, Django, Flask, and MySQL</strong>, and I'm most interested in the space where scalable backend architecture meets intelligent AI systems.</p>
+        <p>My stack lives in <strong>Java, Python, Django, Flask, and MySQL</strong>, and I'm most interested in scalable backend architecture.</p>
         <div class="about-stats">
           <div class="stat-card">
             <div class="stat-num">5+</div>
@@ -643,40 +659,7 @@
         </div>
       </div>
       <div class="reveal reveal-d2">
-        <div class="skill-group">
-          <div class="skill-group-label">Languages</div>
-          <div class="skill-tags">
-            <span class="tag">Java</span><span class="tag">Python</span>
-            <span class="tag">C</span><span class="tag">C#</span><span class="tag">HTML/CSS</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-label">Backend & APIs</div>
-          <div class="skill-tags">
-            <span class="tag">Django</span><span class="tag">Flask</span><span class="tag">REST APIs</span>
-            <span class="tag">JWT Auth</span><span class="tag">JDBC</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-label">Database</div>
-          <div class="skill-tags">
-            <span class="tag">MySQL</span><span class="tag">Indexing</span><span class="tag">Normalization</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-label">Tools</div>
-          <div class="skill-tags">
-            <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span>
-            <span class="tag">VS Code</span><span class="tag">Eclipse</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-label">Core Concepts</div>
-          <div class="skill-tags">
-            <span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span>
-            <span class="tag">OS</span><span class="tag">System Design</span>
-          </div>
-        </div>
+        <div class="skill-group"><div class="skill-group-label">Languages</div><div class="skill-tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C#</span><span class="tag">HTML/CSS</span></div></div><div class="skill-group"><div class="skill-group-label">Frameworks & APIs</div><div class="skill-tags"><span class="tag">Django</span><span class="tag">Flask</span><span class="tag">REST APIs</span></div></div><div class="skill-group"><div class="skill-group-label">Database & Tools</div><div class="skill-tags"><span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span></div></div>
       </div>
     </div>
   </section>
@@ -732,10 +715,20 @@
         </div>
       </div>
 
-      <!-- 02 -->
-      <div class="project-card tilt-card reveal reveal-d2" data-tilt>
+      <!-- 02 SmartBuild -->
+      <div class="project-card tilt-card reveal" data-tilt>
         <div class="pc-glow"></div>
         <div class="pc-num">02</div>
+        <div class="pc-title">SmartBuild – Smart Building Management</div>
+        <div class="pc-desc">Full-stack platform for property operations: IoT device monitoring, energy tracking, maintenance workflows and role-based user access.</div>
+        <div class="pc-stack"><span class="stack-tag">Java 21</span><span class="stack-tag">Spring Boot</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">React</span><span class="stack-tag">Tailwind CSS</span></div>
+        <p><a href="https://smart-build-eight.vercel.app" target="_blank" rel="noopener" class="pc-live-link">Visit Live Site</a></p>
+      </div>
+
+      <!-- 03 -->
+      <div class="project-card tilt-card reveal reveal-d2" data-tilt>
+        <div class="pc-glow"></div>
+        <div class="pc-num">03</div>
         <div class="pc-title">Django OpenStreetMap – Location Finder</div>
         <div class="pc-desc">Interactive location finder web app built with Django and OpenStreetMap integration. Implemented geocoding, location search, and dynamic map rendering with marker placement for real-time place discovery and navigation assistance.</div>
         <div class="pc-stack">
@@ -748,7 +741,7 @@
       <!-- 03 -->
       <div class="project-card tilt-card reveal reveal-d4" data-tilt>
         <div class="pc-glow"></div>
-        <div class="pc-num">03</div>
+        <div class="pc-num">04</div>
         <div class="pc-title">Travel Management System</div>
         <div class="pc-desc">Desktop booking system with end-to-end secure authentication and booking flows via JDBC. Improved data handling efficiency through optimized database interactions and clean architecture.</div>
         <div class="pc-stack">
@@ -917,5 +910,12 @@
       });
     });
   </script>
+<button id="themeBtn" type="button">Dark mode</button>
+<script>
+(()=>{const b=document.getElementById('themeBtn'),r=document.documentElement;
+const set=t=>{r.dataset.theme=t;b.textContent=t==='dark'?'Light mode':'Dark mode'};
+try{set(localStorage.getItem('theme')||'light')}catch(e){set('light')}
+b.onclick=()=>{set(r.dataset.theme==='dark'?'light':'dark');try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}}})();
+</script>
 </body>
 </html>
