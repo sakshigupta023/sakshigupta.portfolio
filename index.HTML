@@ -211,8 +211,9 @@
   </head>
   <body>
     <nav>
-      <b>Sakshi Gupta</b><a href="#about">About</a><a href="#skills">Skills</a
-      ><a href="#experience">Experience</a><a href="#projects">Projects</a
+      <b>Sakshi Gupta</b><a href="#about">About</a
+      ><a href="#experience">Experience</a><a href="#skills">Skills</a
+      ><a href="#projects">Projects</a><a href="#education">Education</a
       ><a href="#contact">Contact</a
       ><button
         onclick="let r=document.documentElement;r.dataset.theme=r.dataset.theme=='dark'?'':'dark'"
@@ -236,30 +237,33 @@
         <img src="profile.jpg" alt="Sakshi Gupta" />
       </div>
       <section id="about">
-        <h2>About</h2>
+        <h2>About me</h2>
         <p>
-          Final-year MCA student (graduating July 2027) with a strong foundation
-          in Java, Python, OOP and DSA. Built Spring Boot backends with secure
-          REST APIs and an ML-based ticket triage tool, and integrated LLM APIs
-          into live iOS apps during an AI Developer Internship.
+          I am a final-year MCA student and Java backend developer. I build
+          secure REST APIs with Spring Boot and PostgreSQL, and I have added LLM
+          features to live iOS apps. I enjoy turning real problems into clean,
+          reliable software.
         </p>
-        <div
-          class="c"
-          style="margin-top: 24px; border-left: 6px solid var(--a)"
-        >
-          <h3>Java Backend Developer with AI integration experience</h3>
-          <p>
-            My core work is Spring Boot APIs, security and databases. My
-            internship added hands-on LLM API integration.
-          </p>
-          <span>Java</span><span>Spring Boot</span><span>Spring Security</span
-          ><span>JPA/Hibernate</span><span>PostgreSQL</span
-          ><span>REST APIs</span><span>DSA</span
-          ><span>LLM API Integration</span>
+      </section>
+      <section id="experience">
+        <h2>Where I worked</h2>
+        <div class="c">
+          <h3>AI Developer Intern, Mayfly Technologies</h3>
+          <small>Remote · Sep – Dec 2025</small>
+          <ul>
+            <li>
+              Built Python REST APIs connecting mobile apps to AI services.
+            </li>
+            <li>
+              Integrated LLM APIs into live iOS apps, including Nuri: AI Therapy
+              and RewireBuddy.
+            </li>
+          </ul>
         </div>
       </section>
       <section id="skills">
         <h2>Technical skills</h2>
+        <p class="key">Dashed tags = currently learning</p>
         <div class="stack">
           <div class="c sk" style="--i: 0">
             <h3>Backend Development</h3>
@@ -267,7 +271,10 @@
               <span>Spring Boot</span><span>Spring Security</span
               ><span>Spring Data JPA</span><span>Hibernate</span
               ><span>Flask</span><span>Django</span><span>REST APIs</span
-              ><span>JWT Authentication</span><span>Swagger/OpenAPI</span>
+              ><span>JWT Authentication</span><span>Swagger/OpenAPI</span
+              ><span class="ln">Microservices</span><span class="ln">Redis</span
+              ><span class="ln">Apache Kafka</span
+              ><span class="ln">FastAPI</span>
             </div>
           </div>
           <div class="c sk" style="--i: 1">
@@ -298,7 +305,9 @@
             <div>
               <span>Git</span><span>GitHub</span><span>Maven</span
               ><span>JUnit 5</span><span>Postman</span><span>Streamlit</span
-              ><span>Plotly</span><span>VS Code</span>
+              ><span>Plotly</span><span>VS Code</span
+              ><span class="ln">Docker</span><span class="ln">Kubernetes</span
+              ><span class="ln">AWS</span><span class="ln">CI/CD</span>
             </div>
           </div>
           <div class="c sk" style="--i: 5">
@@ -307,40 +316,11 @@
               <span>Generative AI</span><span>LLM API Integration</span
               ><span>RAG (fundamentals)</span><span>Text Classification</span
               ><span>Workflow Automation</span><span>scikit-learn</span
-              ><span>TensorFlow.js</span><span>OpenCV</span>
+              ><span>TensorFlow.js</span><span>OpenCV</span
+              ><span class="ln">LangChain</span
+              ><span class="ln">Vector Databases</span>
             </div>
           </div>
-          <div class="c sk" style="--i: 6">
-            <h3>Currently Learning</h3>
-            <div>
-              <span>Microservices</span><span>Docker</span
-              ><span>Kubernetes</span><span>AWS</span
-              ><span>CI/CD with GitHub Actions</span><span>Redis</span
-              ><span>Apache Kafka</span><span>FastAPI</span
-              ><span>LangChain</span><span>Vector Databases</span>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="experience">
-        <h2>Experience</h2>
-        <div class="c">
-          <h3>AI Developer Intern, Mayfly Technologies</h3>
-          <small>Sep – Dec 2025</small>
-          <ul>
-            <li>
-              Developed and maintained Python REST APIs connecting mobile
-              frontends with backend AI services.
-            </li>
-            <li>
-              Integrated LLM APIs into live iOS apps: Nuri: AI Therapy,
-              RewireBuddy and Star Premium Calculator.
-            </li>
-            <li>
-              Collaborated in agile sprints with code reviews and deployments,
-              following strict user-data privacy standards.
-            </li>
-          </ul>
         </div>
       </section>
       <section id="projects">
@@ -501,7 +481,7 @@
         </div>
       </section>
       <section id="contact">
-        <h2>Contact</h2>
+        <h2>Let's connect</h2>
         <p>Open to conversations about software, backend and AI roles.</p>
         <a class="btn" href="mailto:sakshigupta6595@gmail.com">Email me</a>
         <a
@@ -850,6 +830,41 @@
       }
       .ed h3 {
         font-size: 1.25rem;
+      }</style
+    ><style>
+      .key {
+        color: var(--m);
+        text-align: center;
+        margin-bottom: 14px;
+      }
+      .sk span.ln {
+        background: none;
+        border-style: dashed;
+        color: #9198a1;
+      }
+      #about p {
+        font-size: 1.15rem;
+        max-width: 760px;
+      }
+      .hero img {
+        box-shadow: 0 0 40px #58a6ff80;
+      }
+      h1,
+      h2 {
+        text-shadow: 0 0 22px #58a6ff70;
+      }
+      .c {
+        box-shadow: 0 0 18px #58a6ff26;
+        border-color: #2b4a73;
+      }
+      .c:hover {
+        box-shadow: 0 0 30px #58a6ff66;
+      }
+      .btn {
+        box-shadow: 0 0 18px #2ea04370;
+      }
+      #contact {
+        text-align: center;
       }
     </style>
     <script>
